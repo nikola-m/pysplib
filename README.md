@@ -60,7 +60,7 @@ Available under GNU General Public License version 3
 For question write to:  
 Nikola Mirkov   
 email:  
-nmirkov@vinca.rs  
+nmirkov@vin.bg.ac.rs  
 largeddysimulation@gmail.com  
   
 
