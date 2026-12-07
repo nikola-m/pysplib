@@ -49,7 +49,8 @@ You may use pysplib by importing it in Python:
 ```
   
 Have fun!  
-  
+
+![Helmholtz eqn solution](https://github.com/nikola-m/pysplib/blob/master/examples/ex2.png)
 
 # Licence:    
 Available under GNU General Public License version 3  
@@ -62,7 +63,4 @@ email:
 nmirkov@vinca.rs  
 largeddysimulation@gmail.com  
   
-[![githalytics.com
-alpha](https://cruel-carlota.pagodabox.com/3523d5840db5d0347b41d8003e5ceabf
-"githalytics.com")](http://githalytics.com/nikola-m/pysplib)  
 
